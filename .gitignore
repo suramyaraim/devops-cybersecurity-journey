@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+
+# Terraform (state and variables can contain passwords)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Virtual machines and disk images
+*.iso
+*.ova
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+
+# Packet captures (can contain private traffic)
+*.pcap
+*.pcapng
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

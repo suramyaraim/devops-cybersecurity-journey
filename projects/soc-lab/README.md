@@ -1,0 +1,35 @@
+# Red Team / Blue Team Home Lab
+
+A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable machines from Kali Linux and learn to detect those attacks from a defender machine.
+
+## Planned design
+
+| Machine | Role | Status |
+|---|---|---|
+| Kali Linux | Attacker | Installed |
+| Metasploitable | Vulnerable target | Planned |
+| OWASP Juice Shop / DVWA | Vulnerable web apps | Planned |
+| Ubuntu Server (Wazuh, Suricata) | Defender | Planned |
+| Windows VM | Target / endpoint | Planned |
+
+**Network rules**
+
+- Vulnerable machines stay on an isolated VirtualBox network, away from the internet and the home network.
+- NAT is used only when a machine needs internet access for updates.
+- Only 2 or 3 machines run at the same time, because the laptop has a 4-core CPU.
+
+## Progress
+
+- [x] Check VirtualBox and virtualization on the host
+- [x] Install Kali Linux
+- [ ] Finish Kali updates and take a clean snapshot
+- [ ] Build the isolated lab network
+- [ ] Add Metasploitable and run a first scan
+- [ ] Add Juice Shop / DVWA
+- [ ] Add the Ubuntu defender with Wazuh and Suricata
+- [ ] Add the Windows VM
+- [ ] Run attack and detection exercises, then write up the findings
+
+## Notes
+
+1. [Kali Linux setup](01-kali-setup.md)
