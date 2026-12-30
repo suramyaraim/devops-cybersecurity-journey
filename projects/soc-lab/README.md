@@ -7,7 +7,7 @@ A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable 
 | Machine | Role | Status |
 |---|---|---|
 | Kali Linux | Attacker | Installed |
-| Metasploitable | Vulnerable target | Planned |
+| Metasploitable 2 | Vulnerable target | Installed |
 | OWASP Juice Shop / DVWA | Vulnerable web apps | Planned |
 | Ubuntu Server (Wazuh, Suricata) | Defender | Planned |
 | Windows VM | Target / endpoint | Planned |
@@ -24,7 +24,7 @@ A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable 
 - [x] Install Kali Linux
 - [x] Finish Kali updates and take a clean snapshot
 - [x] Build the isolated lab network
-- [ ] Add Metasploitable and run a first scan
+- [x] Add Metasploitable and run a first scan
 - [ ] Add Juice Shop / DVWA
 - [ ] Add the Ubuntu defender with Wazuh and Suricata
 - [ ] Add the Windows VM
@@ -34,3 +34,4 @@ A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable 
 
 1. [Kali Linux setup](01-kali-setup.md)
 2. [Isolated lab network](02-lab-network.md)
+3. [Metasploitable and first scan](03-first-scan.md)
