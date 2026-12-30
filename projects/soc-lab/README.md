@@ -54,3 +54,4 @@ These notes are written for beginners. Work through the pages under **Notes** in
 9. [Juice Shop: login admin (SQL injection)](09-juice-shop-sql-injection.md)
 10. [Juice Shop: view basket (broken access control)](10-juice-shop-view-basket.md)
 11. [Passwords and brute force](11-passwords-and-brute-force.md)
+12. [Detecting a brute-force attack in logs](12-detecting-brute-force.md)
