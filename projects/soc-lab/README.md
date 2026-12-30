@@ -2,6 +2,15 @@
 
 A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable machines from Kali Linux and learn to detect those attacks from a defender machine.
 
+## How to follow along
+
+These notes are written for beginners. Work through the pages under **Notes** in order.
+
+- You need a computer with virtualization support, VirtualBox and enough free memory. This lab uses a laptop with 32 GB of RAM.
+- Take a snapshot after each working stage, so you can go back if something breaks.
+- Choose your own usernames and strong passwords, and never publish them.
+- Keep vulnerable machines on the isolated network, and only test systems you own or have permission to test.
+
 ## Planned design
 
 | Machine | Role | Status |
