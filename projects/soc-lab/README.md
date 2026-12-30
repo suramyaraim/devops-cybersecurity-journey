@@ -56,3 +56,4 @@ These notes are written for beginners. Work through the pages under **Notes** in
 11. [Passwords and brute force](11-passwords-and-brute-force.md)
 12. [Detecting a brute-force attack in logs](12-detecting-brute-force.md)
 13. [Offline password cracking: online vs offline speed](13-offline-cracking.md)
+14. [Burp Suite basics](14-burp-suite-basics.md)
