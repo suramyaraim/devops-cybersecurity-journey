@@ -52,3 +52,4 @@ These notes are written for beginners. Work through the pages under **Notes** in
 7. [Juice Shop: zero stars](07-juice-shop-zero-stars.md)
 8. [Juice Shop: DOM XSS](08-juice-shop-dom-xss.md)
 9. [Juice Shop: login admin (SQL injection)](09-juice-shop-sql-injection.md)
+10. [Juice Shop: view basket (broken access control)](10-juice-shop-view-basket.md)
