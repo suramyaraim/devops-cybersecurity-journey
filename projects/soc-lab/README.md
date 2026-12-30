@@ -23,7 +23,7 @@ A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable 
 - [x] Check VirtualBox and virtualization on the host
 - [x] Install Kali Linux
 - [x] Finish Kali updates and take a clean snapshot
-- [ ] Build the isolated lab network
+- [x] Build the isolated lab network
 - [ ] Add Metasploitable and run a first scan
 - [ ] Add Juice Shop / DVWA
 - [ ] Add the Ubuntu defender with Wazuh and Suricata
@@ -33,3 +33,4 @@ A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable 
 ## Notes
 
 1. [Kali Linux setup](01-kali-setup.md)
+2. [Isolated lab network](02-lab-network.md)
