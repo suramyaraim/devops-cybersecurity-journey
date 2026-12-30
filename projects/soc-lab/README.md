@@ -49,3 +49,4 @@ These notes are written for beginners. Work through the pages under **Notes** in
 4. [OWASP Juice Shop basics](04-juice-shop-basics.md)
 5. [Juice Shop: find the Score Board](05-juice-shop-score-board.md)
 6. [Juice Shop: confidential document](06-juice-shop-confidential-document.md)
+7. [Juice Shop: zero stars](07-juice-shop-zero-stars.md)
