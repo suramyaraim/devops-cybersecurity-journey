@@ -58,3 +58,4 @@ These notes are written for beginners. Work through the pages under **Notes** in
 13. [Offline password cracking: online vs offline speed](13-offline-cracking.md)
 14. [Burp Suite basics](14-burp-suite-basics.md)
 15. [Full pentest: exploiting Metasploitable with Metasploit](15-pentest-metasploit.md)
+16. [The pentest explained simply](15b-pentest-explained-simply.md)
