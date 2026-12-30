@@ -22,7 +22,7 @@ A practice lab in Oracle VirtualBox on a Windows 11 laptop. I attack vulnerable 
 
 - [x] Check VirtualBox and virtualization on the host
 - [x] Install Kali Linux
-- [ ] Finish Kali updates and take a clean snapshot
+- [x] Finish Kali updates and take a clean snapshot
 - [ ] Build the isolated lab network
 - [ ] Add Metasploitable and run a first scan
 - [ ] Add Juice Shop / DVWA

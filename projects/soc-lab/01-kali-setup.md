@@ -22,12 +22,20 @@
 3. Installed Kali using **Guided - use entire disk** and **All files in one partition**.
 4. Kept the default software: Xfce desktop, top10 tools and default tools.
 5. Installed the GRUB boot loader to `/dev/sda`, the virtual disk.
-6. Set the time zone and started the system update:
+6. Set the time zone and updated the whole system:
 
    ```bash
    sudo timedatectl set-timezone Asia/Kolkata
    sudo apt update && sudo apt full-upgrade -y
    ```
+
+7. Checked that no update was left half-installed. No output means everything is fine:
+
+   ```bash
+   sudo dpkg --configure -a
+   ```
+
+8. Took a VirtualBox snapshot named **Clean Kali - updated** as a restore point (30 December 2026).
 
 ## Problems and fixes
 
